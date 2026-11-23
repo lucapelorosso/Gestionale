@@ -2,7 +2,7 @@
 /* Created by: Luca Pelorosso                   */
 /* Created: 2024-03-10                          */
 /* Modified by: Luca Pelorosso                  */
-/* Modified: 2026-11-03                         */
+/* Modified: 2026-11-23                         */
 /* Definition: Creation table city              */
 /************************************************/
 
@@ -49,6 +49,10 @@ INSERT INTO gestionale.city (city_name)
 VALUES ('Cernusco sul Naviglio');
 INSERT INTO gestionale.city (city_name)
 VALUES ('Cervo');
+INSERT INTO gestionale.city (city_name)
+VALUES ('Cesano Maderno');
+INSERT INTO gestionale.city (city_name)
+VALUES ('Chioggia');
 INSERT INTO gestionale.city (city_name)
 VALUES ('Cinisello Balsamo');
 INSERT INTO gestionale.city (city_name)
