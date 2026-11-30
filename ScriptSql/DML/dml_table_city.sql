@@ -162,13 +162,15 @@ VALUES ('Vado Ligure');
 INSERT INTO gestionale.city (city_name)
 VALUES ('Varese');
 INSERT INTO gestionale.city (city_name)
+VALUES ('Venezia');
+INSERT INTO gestionale.city (city_name)
+VALUES ('Verbania');
+INSERT INTO gestionale.city (city_name)
+VALUES ('Verona');
+INSERT INTO gestionale.city (city_name)
 VALUES ('Viterbo');
 INSERT INTO gestionale.city (city_name)
 VALUES ('Vimercate');
-INSERT INTO gestionale.city (city_name)
-VALUES ('Venezia');
-INSERT INTO gestionale.city (city_name)
-VALUES ('Verona');
 
 /* Città Francesi */
 INSERT INTO gestionale.city (city_name)
