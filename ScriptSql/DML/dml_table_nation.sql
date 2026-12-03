@@ -2,7 +2,7 @@
 /* Created by: Luca Pelorosso                   */
 /* Created: 2022-10-27                          */
 /* Modified by: Luca Pelorosso                  */
-/* Modified: 2026-05-07                         */
+/* Modified: 2026-12-03                         */
 /* Definition: insert data table nation         */
 /************************************************/
  
@@ -142,6 +142,8 @@ INSERT INTO gestionale.nation (nation_name)
 VALUES ('Pakistan');
 INSERT INTO gestionale.nation (nation_name)
 VALUES ('Sri Lanka');
+INSERT INTO gestionale.nation (nation_name)
+VALUES ('Tibet');
 INSERT INTO gestionale.nation (nation_name)
 VALUES ('Vietman');
 COMMIT;
