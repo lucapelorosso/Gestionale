@@ -6,7 +6,7 @@
 /* Definition: insert data table nation         */
 /************************************************/
  
-SET SQL_SAFE_UPDATES = 0;
+/*SET SQL_SAFE_UPDATES = 0; */
 DELETE FROM gestionale.nation;
 
 /* Paesi Europa*/
