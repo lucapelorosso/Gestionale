@@ -34,6 +34,8 @@ VALUES ('Belluno');
 INSERT INTO gestionale.city (city_name)
 VALUES ('Bergamo');
 INSERT INTO gestionale.city (city_name)
+VALUES ('Besana Brianza');
+INSERT INTO gestionale.city (city_name)
 VALUES ('Bologna');
 INSERT INTO gestionale.city (city_name)
 VALUES ('Bollate');
