@@ -2,7 +2,7 @@
 /* Created by: Luca Pelorosso                   */
 /* Created: 2022-10-28                          */
 /* Modified by: Luca Pelorosso                  */
-/* Modified: 2025-10-29                         */
+/* Modified: 2026-12-24                         */
 /* Definition: insert data table address        */
 /************************************************/
 
@@ -183,6 +183,24 @@ VALUES
 (select cityID from gestionale.city where city_name ='Sesto San Giovanni' ),
 'Lombardia',
 '20');
+COMMIT;
+
+INSERT INTO gestionale.address
+(
+`nationID`,
+`cap`,
+`tipo`,
+`cityID`,
+`a_address`,
+`a_number`)
+VALUES
+(
+(select nationID from gestionale.nation where nation_name = 'Italia'),
+'20099',
+'Via',
+(select cityID from gestionale.city where city_name ='Sesto San Giovanni' ),
+'Lombardia',
+'4');
 COMMIT;
 
 INSERT INTO gestionale.address
