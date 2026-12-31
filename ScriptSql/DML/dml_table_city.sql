@@ -2,7 +2,7 @@
 /* Created by: Luca Pelorosso                   */
 /* Created: 2024-03-10                          */
 /* Modified by: Luca Pelorosso                  */
-/* Modified: 2026-11-26                         */
+/* Modified: 2026-12-31                         */
 /* Definition: Creation table city              */
 /************************************************/
 
@@ -114,9 +114,9 @@ VALUES ('Novara');
 INSERT INTO gestionale.city (city_name)
 VALUES ('Novi Ligure'); 
 INSERT INTO gestionale.city (city_name)
-VALUES ('Osimo'); 
-INSERT INTO gestionale.city (city_name)
 VALUES ('Oristano'); 
+INSERT INTO gestionale.city (city_name)
+VALUES ('Osimo'); 
 INSERT INTO gestionale.city (city_name)
 VALUES ('Otranto'); 
 INSERT INTO gestionale.city (city_name)
